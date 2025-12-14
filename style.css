@@ -1,0 +1,49 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body{
+  height: 100vh;
+}
+
+.background{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #b45489, #5b0e18);
+}
+
+.clock-card{
+  width: 480px;
+  padding: 60px 80px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+.clock-card h4{
+  font-size: 25px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+#clock{
+  font-size: 64px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+
+.date{
+  font-size: 20px;
+  opacity: 0.95;
+}
